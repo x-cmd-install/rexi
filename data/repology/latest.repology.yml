@@ -4,9 +4,9 @@
     - python3-module-rexi
     - rexi
   visiblename: rexi
-  version: 1.2.1
-  origversion: 1.2.1-alt3
-  status: outdated
+  version: 1.3.0
+  origversion: 1.3.0-alt1
+  status: newest
   summary: Terminal UI for Regex Testing.
   maintainers:
     - medovi@altlinux.org
