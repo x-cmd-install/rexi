@@ -36,22 +36,22 @@ Total: **506** lines of code across **13** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 399 · **Forks**: 17 · **Open issues**: 21 · **Contributors**: 9
+- **Stars**: 399 · **Forks**: 18 · **Open issues**: 21 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 14 · **Open PRs**: 2 · **Closed issues**: 12 · **Open issues**: 9 · **Commits**: 39
+- **Releases**: 11 · **Merged PRs**: 14 · **Open PRs**: 3 · **Closed issues**: 12 · **Open issues**: 9 · **Commits**: 39
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 1 | 0 | 0 | 1 | 2 |
-| last60d | 2026-10-30 | 1 | 1 | 0 | 0 | 1 | 2 |
-| 90d | 2026-09-30 | 1 | 1 | 0 | 0 | 1 | 2 |
-| last180d | 2026-07-02 | 1 | 1 | 0 | 0 | 1 | 2 |
-| 360d | 2026-01-03 | 1 | 2 | 0 | 0 | 2 | 3 |
-| last720d | 2025-01-08 | 2 | 3 | 0 | 1 | 2 | 5 |
+| 30d | 2026-11-30 | 1 | 1 | 1 | 0 | 1 | 2 |
+| last60d | 2026-10-31 | 1 | 1 | 1 | 0 | 1 | 2 |
+| 90d | 2026-10-01 | 1 | 1 | 1 | 0 | 1 | 2 |
+| last180d | 2026-07-03 | 1 | 1 | 1 | 0 | 1 | 2 |
+| 360d | 2026-01-04 | 1 | 2 | 1 | 0 | 2 | 3 |
+| last720d | 2025-01-09 | 2 | 3 | 1 | 1 | 2 | 5 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for rexi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:24:41Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:50:14Z._
