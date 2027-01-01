@@ -14,11 +14,11 @@ x install rexi
 
 ## Code insight
 
-Total: **506** lines of code across **13** files in the top 5 languages.
+Total: **520** lines of code across **13** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 421 | 3 | 68 | 9 |
+| Python | 435 | 4 | 71 | 9 |
 | Toml | 65 | 0 | 28 | 2 |
 | Makefile | 20 | 0 | 7 | 1 |
 | Markdown | 0 | 34 | 15 | 1 |
@@ -30,35 +30,35 @@ Total: **506** lines of code across **13** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.3.0` (2026-12-19)
-- **Last commit**: 2026-12-19
+- **Latest**: `v1.3.1` (2026-12-31)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 399 · **Forks**: 18 · **Open issues**: 21 · **Contributors**: 9
+- **Stars**: 399 · **Forks**: 18 · **Open issues**: 21 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 14 · **Open PRs**: 3 · **Closed issues**: 12 · **Open issues**: 9 · **Commits**: 39
+- **Releases**: 12 · **Merged PRs**: 15 · **Open PRs**: 2 · **Closed issues**: 13 · **Open issues**: 8 · **Commits**: 41
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 1 | 1 | 0 | 1 | 2 |
-| last60d | 2026-11-01 | 1 | 1 | 1 | 0 | 1 | 2 |
-| 90d | 2026-10-02 | 1 | 1 | 1 | 0 | 1 | 2 |
-| last180d | 2026-07-04 | 1 | 1 | 1 | 0 | 1 | 2 |
-| 360d | 2026-01-05 | 1 | 2 | 1 | 0 | 2 | 3 |
-| last720d | 2025-01-10 | 2 | 3 | 1 | 1 | 2 | 5 |
+| 30d | 2026-12-02 | 2 | 2 | 0 | 1 | 0 | 4 |
+| last60d | 2026-11-02 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 90d | 2026-10-03 | 2 | 2 | 0 | 1 | 0 | 4 |
+| last180d | 2026-07-05 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 360d | 2026-01-06 | 2 | 3 | 0 | 1 | 1 | 5 |
+| last720d | 2025-01-11 | 3 | 4 | 0 | 2 | 1 | 7 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [rexi-1.3.0-py3-none-any.whl](https://github.com/royreznik/rexi/releases/download/v1.3.0/rexi-1.3.0-py3-none-any.whl) | 7.0 KiB | `other` |
-| [rexi-1.3.0.tar.gz](https://github.com/royreznik/rexi/releases/download/v1.3.0/rexi-1.3.0.tar.gz) | 5.9 KiB | `native/unknown` |
+| [rexi-1.3.1-py3-none-any.whl](https://github.com/royreznik/rexi/releases/download/v1.3.1/rexi-1.3.1-py3-none-any.whl) | 7.1 KiB | `other` |
+| [rexi-1.3.1.tar.gz](https://github.com/royreznik/rexi/releases/download/v1.3.1/rexi-1.3.1.tar.gz) | 6.1 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -69,4 +69,4 @@ Install metadata for rexi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:50:36Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:15:29Z._

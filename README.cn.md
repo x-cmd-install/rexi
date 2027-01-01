@@ -14,11 +14,11 @@ x install rexi
 
 ## 代码洞察
 
-合计: **506** 行代码（覆盖前 5 种语言、共 **13** 个文件）。
+合计: **520** 行代码（覆盖前 5 种语言、共 **13** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 421 | 3 | 68 | 9 |
+| Python | 435 | 4 | 71 | 9 |
 | Toml | 65 | 0 | 28 | 2 |
 | Makefile | 20 | 0 | 7 | 1 |
 | Markdown | 0 | 34 | 15 | 1 |
@@ -30,35 +30,35 @@ x install rexi
 
 ## 发布
 
-- **最新版本**: `v1.3.0` (2026-12-19)
-- **最近提交**: 2026-12-19
+- **最新版本**: `v1.3.1` (2026-12-31)
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 399 · **Fork**: 18 · **开放 issue**: 21 · **贡献者**: 9
+- **Star**: 399 · **Fork**: 18 · **开放 issue**: 21 · **贡献者**: 10
 
 ## 累计统计
 
-- **发布数**: 11 · **已合并 PR**: 14 · **开放 PR**: 3 · **已关闭 issue**: 12 · **开放 issue**: 9 · **提交数**: 39
+- **发布数**: 12 · **已合并 PR**: 15 · **开放 PR**: 2 · **已关闭 issue**: 13 · **开放 issue**: 8 · **提交数**: 41
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 1 | 1 | 0 | 1 | 2 |
-| last60d | 2026-11-01 | 1 | 1 | 1 | 0 | 1 | 2 |
-| 90d | 2026-10-02 | 1 | 1 | 1 | 0 | 1 | 2 |
-| last180d | 2026-07-04 | 1 | 1 | 1 | 0 | 1 | 2 |
-| 360d | 2026-01-05 | 1 | 2 | 1 | 0 | 2 | 3 |
-| last720d | 2025-01-10 | 2 | 3 | 1 | 1 | 2 | 5 |
+| 30d | 2026-12-02 | 2 | 2 | 0 | 1 | 0 | 4 |
+| last60d | 2026-11-02 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 90d | 2026-10-03 | 2 | 2 | 0 | 1 | 0 | 4 |
+| last180d | 2026-07-05 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 360d | 2026-01-06 | 2 | 3 | 0 | 1 | 1 | 5 |
+| last720d | 2025-01-11 | 3 | 4 | 0 | 2 | 1 | 7 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [rexi-1.3.0-py3-none-any.whl](https://github.com/royreznik/rexi/releases/download/v1.3.0/rexi-1.3.0-py3-none-any.whl) | 7.0 KiB | `other` |
-| [rexi-1.3.0.tar.gz](https://github.com/royreznik/rexi/releases/download/v1.3.0/rexi-1.3.0.tar.gz) | 5.9 KiB | `native/unknown` |
+| [rexi-1.3.1-py3-none-any.whl](https://github.com/royreznik/rexi/releases/download/v1.3.1/rexi-1.3.1-py3-none-any.whl) | 7.1 KiB | `other` |
+| [rexi-1.3.1.tar.gz](https://github.com/royreznik/rexi/releases/download/v1.3.1/rexi-1.3.1.tar.gz) | 6.1 KiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -69,4 +69,4 @@ rexi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:50:36Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:15:29Z._
