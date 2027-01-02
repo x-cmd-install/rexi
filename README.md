@@ -46,12 +46,12 @@ Total: **520** lines of code across **13** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 2 | 0 | 1 | 0 | 4 |
-| last60d | 2026-11-02 | 2 | 2 | 0 | 1 | 0 | 4 |
-| 90d | 2026-10-03 | 2 | 2 | 0 | 1 | 0 | 4 |
-| last180d | 2026-07-05 | 2 | 2 | 0 | 1 | 0 | 4 |
-| 360d | 2026-01-06 | 2 | 3 | 0 | 1 | 1 | 5 |
-| last720d | 2025-01-11 | 3 | 4 | 0 | 2 | 1 | 7 |
+| 30d | 2026-12-03 | 2 | 2 | 0 | 1 | 0 | 4 |
+| last60d | 2026-11-03 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 90d | 2026-10-04 | 2 | 2 | 0 | 1 | 0 | 4 |
+| last180d | 2026-07-06 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 360d | 2026-01-07 | 2 | 3 | 0 | 1 | 1 | 5 |
+| last720d | 2025-01-12 | 3 | 4 | 0 | 2 | 1 | 7 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for rexi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:15:29Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:46:40Z._
